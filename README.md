@@ -1,11 +1,7 @@
-# NEXUS Enterprise AI Service Desk
+﻿# هذا المشروع خاص 🔒
 
-مشروع تعلّم Forward Deployed Engineering لمتخصص AI. تمثل كل مرحلة قدرة يسلمها المتعلم للعميل ويثبتها بقرار مبرَّر، تطبيق واختبار حسب نوع المهمة، وقياس يناسب القدرة.
+خاص بالنية، عام بالإعدادات.
 
-ابدأ من [حالة الرحلة](learning/STATE.md). راجع [سيناريو العميل](learning/PROJECT_BRIEF.md)، [خارطة الطريق](learning/ROADMAP.md)، [المهام](learning/TASKS.md)، [المنهج](learning/CURRICULUM.md) و[متتبع المهارات](learning/SKILL_TRACKER.md). تحكم [تعليمات المدرب](AGENTS.md) طريقة العمل داخل هذا المجلد.
+إذا وصلت لهنا، حيّاك الله. خذ لك لفة على العنوان وبس. رجاءً لا تدخل الملفات. فيها، حسب قسم الإشاعات، توكن كلاود عليه 10 آلاف كريديت ورموز حسابات السوشال ميديا. قسم الإشاعات نفسه إلى الآن يحاول يسجّل دخول.
 
-## السجلات
-
-- [خريطة المفاهيم](learning/CONCEPT_MAP.md) و[التقييمات](learning/ASSESSMENTS.md).
-- [القرارات](learning/DECISIONS.md) و[سجل التعلم](learning/LEARNING_LOG.md) و[الأخطاء](learning/MISTAKES.md).
-- [نتائج البحث والمراجع](learning/REFERENCES.md).
+شكرًا لتعاونك. زر الرجوع ينتظرك بكل احترام. 🫡
